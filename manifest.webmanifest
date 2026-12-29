@@ -1,0 +1,11 @@
+{
+  "name": "Hravý svět Nikyho",
+  "short_name": "Nikyho svět",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4ed",
+  "theme_color": "#eaf2f3",
+  "description": "Inspirace na hry, tvoření, samostatné aktivity a večerní rutinu pro Nikyho."
+}
