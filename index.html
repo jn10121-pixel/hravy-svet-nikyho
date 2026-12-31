@@ -2,8 +2,10 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#eaf2f3"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hravý svět Nikyho"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#eaf2f3"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Hravý svět Nikyho">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Hravý svět Nikyho</title>
 <style>
 :root{--bg:#f4f4ed;--paper:#fffefa;--ink:#34433f;--muted:#7b8981;--line:#e4e6dc;--blue:#b9dce6;--blue2:#e1f0f3;--green:#dce9d2;--green2:#78966b;--yellow:#f4df9b;--cream:#f6ead8;--coral:#e9b9a2;--shadow:0 8px 26px #43534b0c}
@@ -19,7 +21,7 @@ h2{font-size:19px;letter-spacing:-.3px;margin:4px 0 11px}h3{font-size:15px;margi
 <body>
 <header><div class="eyebrow">Malá dobrodružství každý den</div><h1>Hravý svět Nikyho <span>✦</span></h1><div class="sub">Nápady na společný čas, tvoření a objevování.</div></header>
 <nav id="nav">
-<button class="active" data-tab="home">☀️ Domů</button><button data-tab="activities">🧩 Aktivity</button><button data-tab="quick">⚡ Rychlé hraní</button><button data-tab="craft">🎨 Tvoření</button><button data-tab="study">📚 Maminčin čas</button><button data-tab="evening">🌙 Večerní rutina</button><button data-tab="progress">🌱 Náš pokrok</button>
+<button class="active" data-tab="home">☀️ Domů</button><button data-tab="activities">🧩 Aktivity</button><button data-tab="quick">⚡ Rychlé hraní</button><button data-tab="craft">🎨 Tvoření</button><button data-tab="study">📚 Maminčin čas</button><button data-tab="evening">🌙 Večerní rutina</button><button data-tab="emotions">💛 Emoce a výzvy</button><button data-tab="progress">🌱 Náš pokrok</button>
 </nav>
 <main>
 <section id="home" class="panel active">
@@ -55,6 +57,21 @@ h2{font-size:19px;letter-spacing:-.3px;margin:4px 0 11px}h3{font-size:15px;margi
 <div class="card"><div class="row"><div><div class="eyebrow">NÁŠ VEČERNÍ CHECKLIST</div><h2>Jdeme krok za krokem</h2></div><span class="pill" id="eveningProgress">0 / 7</span></div><div class="progressbar"><span id="eveningBar" style="width:0%"></span></div><div id="eveningSteps" style="margin-top:10px"></div><button class="btn secondary" style="margin-top:12px" onclick="resetEvening()">↻ Vynulovat dnešní rutinu</button></div>
 <div class="card"><h2>Co může pomoct s usínáním</h2><div class="small">• Poslední hodinu ztlumit světla a vynechat obrazovky a divoké hry.<br><br>• Večeři, hygienu a pyžamo přesunout před pohádku, aby po příběhu už nenásledovalo další pobíhání.<br><br>• Nabídnout dvě malé volby („které pyžamo?“), ale držet pořadí kroků.<br><br>• Při odkládání klidně a stručně opakovat stejnou větu: „Je čas spát, jsem tady.“<br><br>• Když vstane, bez dlouhého vyjednávání ho klidně vrátit do postele. Hodně chválit spolupráci, nevyžadovat okamžité usnutí.</div></div>
 <div class="card"><h2>Když se usínání nedaří</h2><p class="small">Zkus několik dní zapisovat, kdy Niky vstával, zda a jak dlouho spal po obědě, kdy začala rutina a kdy skutečně usnul. Pokud v posteli pravidelně dlouho neusíná, může být čas ulehnutí příliš brzy nebo denní spánek snižuje večerní ospalost. Čas posouvej po 10–15 minutách a sleduj několik dní, ne podle jednoho večera.</p><div class="note">Pokud výrazně chrápe, má pauzy v dýchání, neklidný spánek s častým probouzením nebo je přes den nápadně unavený, prober to s pediatrem.</div></div>
+</section>
+<section id="emotions" class="panel">
+<div class="hero" style="min-height:165px"><span class="age">Učíme se zvládat velké pocity</span><h2>Všechny emoce<br>sem patří.</h2><p>Niky se může zlobit, být zklamaný i nesouhlasit. Společně se učíme, co s tím můžeme dělat.</p></div>
+<div class="card"><div class="eyebrow">MALÝ TAHÁK PRO MAMINKU</div><h2>Když přijde vztek nebo uražení</h2><div class="study-plan-block"><b>1. Pojmenuj, co vidíš</b><p class="small">„Vidím, že tě to naštvalo. Chtěl jsi ještě házet.“</p></div><div class="study-plan-block"><b>2. Drž hranici krátce a klidně</b><p class="small">„Můžeš se zlobit, ale hračky neházíme.“</p></div><div class="study-plan-block"><b>3. Dopřej prostor a zůstaň dostupná</b><p class="small">„Můžeš být chvíli sám. Jsem tady, až budeš chtít.“ Nenutit k objetí ani k rozhovoru.</p></div><div class="study-plan-block"><b>4. Po uklidnění se vraťte k situaci</b><p class="small">Krátce pojmenujte, co se stalo, napravte případnou škodu a nabídni možnost pokračovat.</p></div><div class="note">Emoce přijímáme, nebezpečné nebo ubližující chování zastavujeme. Nemusíme každou situaci dlouze rozebírat.</div></div>
+<div class="row"><h2>Hry na emoce a frustraci</h2><span class="small">5–15 minut</span></div>
+<div class="activity-grid">
+<article class="activity"><div class="art">🎭</div><h3>Hádej, jak se cítím</h3><div class="meta">5–10 min · emoce a řeč</div><p class="small">Střídejte se v předvádění radosti, smutku, vzteku, strachu a překvapení. Niky hádá a zkusí říct, kdy se tak může cítit.</p><div class="note">Neexistuje špatná odpověď. Každý může prožívat situaci jinak.</div></article>
+<article class="activity"><div class="art">🎲</div><h3>Kostka překvapení</h3><div class="meta">5–10 min · pružnost a střídání</div><p class="small">Házejte kostkou a přijměte každý výsledek. Zkuste společně říkat: „Padlo něco jiného, než jsem chtěl. Zkusím další tah.“</p><div class="note">Začni sama modelováním klidné reakce. Nevyvolávej záměrně frustraci.</div></article>
+<article class="activity"><div class="art">🧱</div><h3>Věž, která spadne</h3><div class="meta">10 min · odolnost</div><p class="small">Postavte věž z kostek. Když spadne, pojmenuj zklamání a společně vymyslete, jak ji postavit stabilněji.</p><div class="note">Není cílem věž schválně bořit, ale ukázat, že chyba se dá opravit.</div></article>
+<article class="activity"><div class="art">🧸</div><h3>Plyšák se zlobí</h3><div class="meta">10 min · empatie</div><p class="small">Plyšákovi se něco nepovedlo a trucuje. Niky mu může poradit, co by mu pomohlo – prostor, objetí, pomoc nebo slova.</p><div class="note">Nabídni různé možnosti, ale nech Nikyho vymyslet vlastní řešení.</div></article>
+<article class="activity"><div class="art">⏳</div><h3>Ještě chvilku počkáme</h3><div class="meta">3–5 min · čekání</div><p class="small">Při běžné činnosti si krátce procvičte čekání na řadu – třeba při posílání autíčka po dráze. Začni velmi krátkým čekáním.</p><div class="note">Čekání má být krátké a přiměřené. Nezadržuj schválně důležitou věc.</div></article>
+<article class="activity"><div class="art">💬</div><h3>Co můžu říct místo házení?</h3><div class="meta">5 min · vyjadřování potřeb</div><p class="small">S plyšákem nebo při hře nacvičte věty: „Zlobím se“, „Ještě chci“, „Potřebuju pomoct“, „Chci chvíli sám“.</p><div class="note">Věty připomínej v klidné chvíli, ne jako požadavek uprostřed vzteku.</div></article>
+</div>
+<div class="card"><h2>Věty, které můžeš použít</h2><p class="small">„Vidím, že tě to mrzí.“<br><br>„Chtěl jsi, aby to dopadlo jinak.“<br><br>„Můžeš být naštvaný. Nedovolím ale házet hračkami.“<br><br>„Chceš obejmout, nebo chvíli prostor?“<br><br>„Až budeš připravený, můžeme pokračovat.“</p></div>
+<div class="card"><h2>Malé připomenutí pro rodiče</h2><p class="small">Únava, hlad, přechody mezi činnostmi a příliš mnoho podnětů mohou reakce zesílit. Sleduj, co se dělo před vztekem, ale nehledej v každé reakci skrytý problém. Když sama zvýšíš hlas, můžeš se po uklidnění omluvit a znovu nastavit hranici.</p><div class="note">Pokud by se reakce výrazně zhoršovaly, byly dlouhé a velmi intenzivní, docházelo k častému ubližování sobě či druhým nebo by potíže narušovaly běžné fungování doma i ve školce, prober to s pediatrem.</div></div>
 </section>
 <section id="progress" class="panel">
 <div class="eyebrow">NAŠE SPOLEČNÉ CHVÍLE</div><h2>Náš pokrok</h2>
@@ -212,5 +229,5 @@ function renderEvening(){let today=new Date().toLocaleDateString("sv-SE");if(eve
 function renderAll(){renderHome();renderChips();renderActivities();setQuick(quickFilter);setCraft(craftFilter);renderProgress();renderStudy();renderEvening()}
 document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("nav button,.panel").forEach(x=>x.classList.remove("active"));b.classList.add("active");$(b.dataset.tab).classList.add("active");if(b.dataset.tab==="progress")renderProgress()}));
 renderAll();
-</script><script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
-</body></html>
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}
+</script></body></html>
